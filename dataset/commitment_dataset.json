@@ -1,0 +1,23 @@
+
+[
+  {"id": 1, "message": "I'll send you the assignment tomorrow.", "is_commitment": 1},
+  {"id": 2, "message": "I will share the project files tonight.", "is_commitment": 1},
+  {"id": 3, "message": "Sure, I'll complete the task by Friday.", "is_commitment": 1},
+  {"id": 4, "message": "I promise I'll call you later.", "is_commitment": 1},
+  {"id": 5, "message": "I'll try to finish the report today.", "is_commitment": 1},
+  {"id": 6, "message": "I'm going to upload the documents.", "is_commitment": 1},
+  {"id": 7, "message": "I will help you with the project.", "is_commitment": 1},
+  {"id": 8, "message": "Don't worry, I'll take care of it.", "is_commitment": 1},
+  {"id": 9, "message": "I can submit the form by Monday.", "is_commitment": 1},
+  {"id": 10, "message": "I'll book the tickets this evening.", "is_commitment": 1},
+  {"id": 11, "message": "Can you send me the assignment?", "is_commitment": 0},
+  {"id": 12, "message": "Did you finish the project?", "is_commitment": 0},
+  {"id": 13, "message": "The assignment is very difficult.", "is_commitment": 0},
+  {"id": 14, "message": "Please share the notes with me.", "is_commitment": 0},
+  {"id": 15, "message": "I received the documents yesterday.", "is_commitment": 0},
+  {"id": 16, "message": "Are you coming to college tomorrow?", "is_commitment": 0},
+  {"id": 17, "message": "We should work on this project.", "is_commitment": 0},
+  {"id": 18, "message": "The meeting starts at 10 AM.", "is_commitment": 0},
+  {"id": 19, "message": "Thanks for sharing the PDF.", "is_commitment": 0},
+  {"id": 20, "message": "Maybe we can discuss this later.", "is_commitment": 0}
+]
