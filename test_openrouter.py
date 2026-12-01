@@ -56,5 +56,6 @@ try:
     print("\nSUCCESS! LLM is running.")
 
 except Exception as error:
-    print("\nOPENROUTER ERROR:")
-    print(error)
+    raise RuntimeError(
+        f"OpenRouter smoke test failed ({type(error).__name__})."
+    ) from None

@@ -15,6 +15,8 @@ result = extract_commitments(messages)
 
 print("\nCOMMITMIND AI EXTRACTION")
 print("=" * 50)
+print("Provider:", result["_metadata"]["provider"])
+print("Model:", result["_metadata"]["model"])
 
 for item in result["commitments"]:
     print("\nTask:", item["task"])

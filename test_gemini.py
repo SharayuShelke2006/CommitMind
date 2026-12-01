@@ -34,4 +34,4 @@ try:
 
 except Exception as error:
     print("\nGEMINI API ERROR:")
-    print(error)
+    print(type(error).__name__)

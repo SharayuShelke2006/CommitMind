@@ -1,23 +1,852 @@
-
 [
-  {"id": 1, "message": "I'll send you the assignment tomorrow.", "is_commitment": 1},
-  {"id": 2, "message": "I will share the project files tonight.", "is_commitment": 1},
-  {"id": 3, "message": "Sure, I'll complete the task by Friday.", "is_commitment": 1},
-  {"id": 4, "message": "I promise I'll call you later.", "is_commitment": 1},
-  {"id": 5, "message": "I'll try to finish the report today.", "is_commitment": 1},
-  {"id": 6, "message": "I'm going to upload the documents.", "is_commitment": 1},
-  {"id": 7, "message": "I will help you with the project.", "is_commitment": 1},
-  {"id": 8, "message": "Don't worry, I'll take care of it.", "is_commitment": 1},
-  {"id": 9, "message": "I can submit the form by Monday.", "is_commitment": 1},
-  {"id": 10, "message": "I'll book the tickets this evening.", "is_commitment": 1},
-  {"id": 11, "message": "Can you send me the assignment?", "is_commitment": 0},
-  {"id": 12, "message": "Did you finish the project?", "is_commitment": 0},
-  {"id": 13, "message": "The assignment is very difficult.", "is_commitment": 0},
-  {"id": 14, "message": "Please share the notes with me.", "is_commitment": 0},
-  {"id": 15, "message": "I received the documents yesterday.", "is_commitment": 0},
-  {"id": 16, "message": "Are you coming to college tomorrow?", "is_commitment": 0},
-  {"id": 17, "message": "We should work on this project.", "is_commitment": 0},
-  {"id": 18, "message": "The meeting starts at 10 AM.", "is_commitment": 0},
-  {"id": 19, "message": "Thanks for sharing the PDF.", "is_commitment": 0},
-  {"id": 20, "message": "Maybe we can discuss this later.", "is_commitment": 0}
+  {
+    "id": 1,
+    "message": "I'll submit the lab report before Thursday.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 2,
+    "message": "I will send you the revised slides tonight.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 3,
+    "message": "I promise to call the supplier after lunch.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 4,
+    "message": "I'll upload the signed form by noon tomorrow.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 5,
+    "message": "I will bring the project files to the meeting.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 6,
+    "message": "I'll book the conference room this afternoon.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 7,
+    "message": "I will review your application by Monday.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 8,
+    "message": "I'll deliver the printed copies before class.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "train"
+  },
+  {
+    "id": 9,
+    "message": "I will update the spreadsheet tonight.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "test"
+  },
+  {
+    "id": 10,
+    "message": "I'll share the final design with the team tomorrow.",
+    "is_commitment": 1,
+    "category": "definite",
+    "split": "test"
+  },
+  {
+    "id": 11,
+    "message": "I'll try to finish the draft by Friday.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 12,
+    "message": "I might be able to send the notes this evening.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 13,
+    "message": "I can probably review the slides tomorrow.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 14,
+    "message": "I'll see if I can book the room before lunch.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 15,
+    "message": "I may get the figures to you sometime next week.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 16,
+    "message": "I'll do my best to submit the form by Monday.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 17,
+    "message": "I should be able to call the client after work.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 18,
+    "message": "Maybe I can upload the photos tonight.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "train"
+  },
+  {
+    "id": 19,
+    "message": "I'll hopefully complete the edits before the demo.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "test"
+  },
+  {
+    "id": 20,
+    "message": "I could likely bring the files to class on Tuesday.",
+    "is_commitment": 1,
+    "category": "tentative",
+    "split": "test"
+  },
+  {
+    "id": 21,
+    "message": "Leave the printing to me; you'll have the copies tomorrow.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 22,
+    "message": "I'll make sure the team receives the schedule tonight.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 23,
+    "message": "You can count on me to arrange the pickup.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 24,
+    "message": "I'll take care of getting the room ready before everyone arrives.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 25,
+    "message": "I'll see that the invoice reaches accounting today.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 26,
+    "message": "No need to worry about the slides; I'll get them over to you.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 27,
+    "message": "I'll ensure the equipment is returned before closing.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 28,
+    "message": "I'll handle the booking and send you the confirmation.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "train"
+  },
+  {
+    "id": 29,
+    "message": "Leave the report with me; it'll be ready for Monday's review.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "test"
+  },
+  {
+    "id": 30,
+    "message": "The access request is mine; expect it before the deadline.",
+    "is_commitment": 1,
+    "category": "indirect_promise",
+    "split": "test"
+  },
+  {
+    "id": 31,
+    "message": "Sure, I'll take care of it.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Can you send the draft to the group by tomorrow?"
+  },
+  {
+    "id": 32,
+    "message": "Okay, I'll send that over after lunch.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Please complete the chart before the review."
+  },
+  {
+    "id": 33,
+    "message": "Yes, I'll finish it before the review.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Could you share the files after lunch?"
+  },
+  {
+    "id": 34,
+    "message": "No problem, I'll bring them tomorrow.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Can you bring the samples to class?"
+  },
+  {
+    "id": 35,
+    "message": "I'll do that by the end of the day.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Please finish the edits before the demo."
+  },
+  {
+    "id": 36,
+    "message": "All right, I'll get it to you on Friday.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Would you deliver the package on Friday?"
+  },
+  {
+    "id": 37,
+    "message": "I can handle that before the meeting.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Can you handle the update tonight?"
+  },
+  {
+    "id": 38,
+    "message": "Sure, I'll update those tonight.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "train",
+    "context": "Please revise those before the meeting."
+  },
+  {
+    "id": 39,
+    "message": "Absolutely, that's on my list for tonight.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "test",
+    "context": "Can you make sure the equipment is ready for class?"
+  },
+  {
+    "id": 40,
+    "message": "Room booking is covered for next week.",
+    "is_commitment": 1,
+    "category": "context_dependent",
+    "split": "test",
+    "context": "Would you reserve a room for next week?"
+  },
+  {
+    "id": 41,
+    "message": "Can you send me the presentation by Friday?",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 42,
+    "message": "Please upload the signed document when you can.",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 43,
+    "message": "Would you review my draft before the meeting?",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 44,
+    "message": "Could someone book a room for the workshop?",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 45,
+    "message": "I need you to call the vendor this afternoon.",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 46,
+    "message": "Will you bring the samples to class tomorrow?",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 47,
+    "message": "Please share the updated budget with us.",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 48,
+    "message": "Can you finish the slides before lunch?",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "train"
+  },
+  {
+    "id": 49,
+    "message": "Would you submit this application for me?",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "test"
+  },
+  {
+    "id": 50,
+    "message": "Remember to send the invoice to accounting.",
+    "is_commitment": 0,
+    "category": "request",
+    "split": "test"
+  },
+  {
+    "id": 51,
+    "message": "Maybe we should review the design next week.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 52,
+    "message": "We could ask the team to share their notes.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 53,
+    "message": "It might be useful to update the schedule today.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 54,
+    "message": "How about booking the larger conference room?",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 55,
+    "message": "Perhaps the report needs another round of edits.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 56,
+    "message": "We should consider calling the supplier tomorrow.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 57,
+    "message": "Why don't we upload the files before the demo?",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 58,
+    "message": "It would be better to submit the form early.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "train"
+  },
+  {
+    "id": 59,
+    "message": "I think someone could bring snacks to the workshop.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "test"
+  },
+  {
+    "id": 60,
+    "message": "Let's try to finish the discussion before noon.",
+    "is_commitment": 0,
+    "category": "suggestion",
+    "split": "test"
+  },
+  {
+    "id": 61,
+    "message": "I won't send the draft tonight.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 62,
+    "message": "I can't finish the report by Friday.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 63,
+    "message": "I have not submitted the application yet.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 64,
+    "message": "I'm not going to call the supplier today.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 65,
+    "message": "I didn't upload the photos yesterday.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 66,
+    "message": "I won't be able to bring the equipment tomorrow.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 67,
+    "message": "I haven't shared the revised budget.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 68,
+    "message": "I cannot book the room before the event.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "train"
+  },
+  {
+    "id": 69,
+    "message": "I decided not to review the slides this week.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "test"
+  },
+  {
+    "id": 70,
+    "message": "I didn't promise to deliver the package.",
+    "is_commitment": 0,
+    "category": "negation_refusal",
+    "split": "test"
+  },
+  {
+    "id": 71,
+    "message": "I sent the final slides yesterday.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 72,
+    "message": "The report was submitted last Monday.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 73,
+    "message": "I already called the supplier this morning.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 74,
+    "message": "We finished the migration before the holiday.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 75,
+    "message": "I uploaded the photos after the event.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 76,
+    "message": "The signed form reached the office yesterday.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 77,
+    "message": "I brought the samples to class last week.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 78,
+    "message": "The booking was confirmed this morning.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "train"
+  },
+  {
+    "id": 79,
+    "message": "I shared the notes with everyone on Tuesday.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "test"
+  },
+  {
+    "id": 80,
+    "message": "The client received the revised invoice last night.",
+    "is_commitment": 0,
+    "category": "past_action",
+    "split": "test"
+  },
+  {
+    "id": 81,
+    "message": "The office closes at six every weekday.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 82,
+    "message": "My presentation is about renewable energy.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 83,
+    "message": "The project files are in the shared folder.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 84,
+    "message": "Friday is the final day of the semester.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 85,
+    "message": "The supplier usually delivers on Mondays.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 86,
+    "message": "I have a meeting with the design team tomorrow.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 87,
+    "message": "The application form has three sections.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 88,
+    "message": "Our team works remotely on Wednesdays.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "train"
+  },
+  {
+    "id": 89,
+    "message": "The report describes last year's results.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "test"
+  },
+  {
+    "id": 90,
+    "message": "There are two conference rooms on this floor.",
+    "is_commitment": 0,
+    "category": "general_statement",
+    "split": "test"
+  },
+  {
+    "id": 91,
+    "message": "If I have time, I might review the draft.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 92,
+    "message": "I could send the notes if the meeting ends early.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 93,
+    "message": "Maybe I'll call them, but I haven't decided.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 94,
+    "message": "If the files arrive, we can discuss them tomorrow.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 95,
+    "message": "I would submit the form if I had the required details.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 96,
+    "message": "I may book a room, depending on the final headcount.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 97,
+    "message": "Perhaps I will help after I check my schedule.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 98,
+    "message": "I can try to finish, but there is no guarantee.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "train"
+  },
+  {
+    "id": 99,
+    "message": "If the client approves, the team might update the plan.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "test"
+  },
+  {
+    "id": 100,
+    "message": "I am thinking about calling the supplier next week.",
+    "is_commitment": 0,
+    "category": "conditional_or_uncertain",
+    "split": "test"
+  },
+  {
+    "id": 101,
+    "message": "I need to cancel my promise to send the report.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 102,
+    "message": "I won't be able to deliver the samples after all.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 103,
+    "message": "Please cancel my commitment to book the room.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 104,
+    "message": "I can no longer finish the edits by Friday.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 105,
+    "message": "I'm withdrawing my offer to review the application.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 106,
+    "message": "I have to call off the plan to upload the files.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 107,
+    "message": "I need to cancel the booking I promised to make.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 108,
+    "message": "I can't keep my commitment to bring the equipment.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "train"
+  },
+  {
+    "id": 109,
+    "message": "The promise to share the notes is withdrawn.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "test"
+  },
+  {
+    "id": 110,
+    "message": "I won't be completing the requested update after all.",
+    "is_commitment": 0,
+    "category": "cancellation",
+    "split": "test"
+  },
+  {
+    "id": 111,
+    "message": "Move the report deadline to next Tuesday instead.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 112,
+    "message": "The due date is now Friday, not Wednesday.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 113,
+    "message": "Can we reschedule the slide review until Monday?",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 114,
+    "message": "Please push the form deadline to 12/12/2026.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 115,
+    "message": "The report is due on 2026-12-18 instead.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 116,
+    "message": "Let's change the deadline for the call to tomorrow.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 117,
+    "message": "The new deadline for the files is next week.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 118,
+    "message": "Could you postpone the review until Thursday?",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "train"
+  },
+  {
+    "id": 119,
+    "message": "I need to move the booking deadline to 13/12/2026.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "test"
+  },
+  {
+    "id": 120,
+    "message": "The revised due date is now Monday instead.",
+    "is_commitment": 0,
+    "category": "deadline_revision",
+    "split": "test"
+  }
 ]
