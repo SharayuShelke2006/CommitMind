@@ -136,3 +136,6 @@ are sent to that provider. Use synthetic data for public demonstrations.
 
 See [docs/architecture.md](docs/architecture.md) for the application flow and
 data model, and [docs/api.md](docs/api.md) for API request and response usage.
+
+
+<img width="953" height="489" alt="image" src="https://github.com/user-attachments/assets/5d4131e7-f735-4ff7-9e8a-92ae8c00e64e" />
